@@ -1,0 +1,5 @@
+Single Agent là kiến trúc trong đó một Agent trung tâm điều phối luồng xử lý. Agent nhận yêu cầu người dùng, phân tích ý định và quyết định gọi tools phù hợp (ví dụ: RAG để tra cứu tri thức, API để truy vấn dịch vụ bên ngoài, Database để đọc/ghi dữ liệu nội bộ). Sau khi thu thập kết quả từ các tools, Agent tổng hợp và trả lời.
+
+So với Multi-Agent, Single Agent đơn giản hơn về điều phối và quan sát, dễ kiểm soát hành vi và audit. Tuy nhiên, Multi-Agent có thể phù hợp khi cần chuyên môn hoá cao giữa các vai trò và có nhu cầu song song hoá.
+
+RAG (Retrieval-Augmented Generation) kết hợp tìm kiếm vector trên tri thức cục bộ với mô hình sinh để tạo câu trả lời có trích dẫn ngữ cảnh. Trong demo này, chúng ta dùng OpenAI Embeddings và FAISS để index và truy vấn trên thư mục data/corpus.
